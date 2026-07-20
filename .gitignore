@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Next.js output
+.next/
+out/
+
+# Local environment files
+.env*
+!.env.example
+
+# Logs and generated files
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# Hosting and operating system files
+.vercel/
+.DS_Store
